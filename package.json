@@ -1,0 +1,10 @@
+{
+  "name": "receipt-graph-docs",
+  "private": true,
+  "packageManager": "npm@10",
+  "scripts": {
+    "start": "npm --prefix docs-site run start",
+    "build": "npm --prefix docs-site run build",
+    "typecheck": "npm --prefix docs-site run typecheck"
+  }
+}
